@@ -10,7 +10,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-anasmasama.dev-0a192f?style=for-the-badge&logo=vercel&logoColor=white)](https://www.anasmasama.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-anasmasama-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anasmasama)
-[![X](https://img.shields.io/badge/X-@Anas__Abubakar70-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Anas_Abubakar70)
+[![X](https://img.shields.io/badge/X-@Anasmasama-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Anasmasama)
 [![DEV](https://img.shields.io/badge/DEV-anasmasama-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/anasmasama)
 
 ![Profile views](https://komarev.com/ghpvc/?username=Anasabubakar&style=flat-square&color=0a192f&label=profile+views)
